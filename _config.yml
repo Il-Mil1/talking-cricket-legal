@@ -1,6 +1,6 @@
 theme: jekyll-theme-minimal
 title: Talking Cricket
-description: Reminders from a talking cricket: on time, witty and fully offline.
+description: "Reminders from a talking cricket: on time, witty and fully offline."
 defaults:
   - scope:
       path: ""
